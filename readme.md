@@ -97,7 +97,8 @@ PhishGuard-AI/
 ```bash
 git clone git@github.com:Ketan1530/PhishGuard-AI.git
 cd PhishGuard-AI
-git checkout manas
+git checkout ketan
+
 ```
 
 ### 2\. Configure Environment
@@ -130,12 +131,8 @@ npm run dev
 
 ## 👨‍💻 Author
 
-**Manas Hitendra Bramhankar**
-*Full-Stack AI Developer | 3rd Year B.Tech (AI & DS)*
-
-  - 💼 **Intern at AI Alley**
-  - 🚀 **Founder of 7 Vogue Streetwear**
-  - 📍 **Nashik, Maharashtra, India**
+**HackersMind Team**  
+*Rising India Hackathon 1.0 Nagpur Institute of Technology (NIT),Nagpur.*
 
 -----
 
@@ -155,4 +152,4 @@ npm run dev
 
 Add a folder named `assets/screenshots/` to your repo and put 2-3 clean screenshots of the **Threat Map** and **AI Assistant** there. Update the `img src` in the README to point to them. This makes the README look 100x more professional when the judges open it\!
 
-**You are now fully pushed to the `manas` branch and ready to win\! Any last-minute UI tweaks?**
+**You are now fully pushed to the `ketan` branch and ready to win\! Any last-minute UI tweaks?**
